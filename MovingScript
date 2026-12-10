@@ -1,18 +1,18 @@
 -- 開啟一個無限循環，讓物件永遠來回移動
 while true do
-	-- for loop 1：將物件沿著 Z 軸向前移動
-	-- 重複執行 30 次 (count 從 1 開始, 每次增加 1, 直到達到 30 為止)
-	for count = 1, 30, 1 do
-		-- 在 Z 軸上將物件向前移動 1 個單位
+	-- for loop 1：將物件沿著藍色箭頭方向向前移動 (選擇一個"Part"，然後選擇"Move"，就能看到"Part"可移動的方向。)
+	-- 重複執行 30 次 (count/計數 從 "1" 開始, 達到 "30" 時結束, 物件每次移動時計數加 "1")
+	for count = 1, 30, 1 do 
+		-- 在藍色箭頭方向將物件向前移動 1 個單位
 		script.Parent.Position += Vector3.new(0, 0, 1)
 		-- 暫停 0.5 秒後再進行下一次移動
 		task.wait(0.5)
 	end
-	-- for loop 2：將物件沿著正 Z 軸向後移動
+	-- for loop 2：將物件沿著藍色箭頭方向向後移動
 	-- 重複執行 30 次
 	for count = 1, 30, 1 do
-		-- 在 Z 軸上將物件向後移動 1 個單位（返回起點）
-		script.Parent.Position += Vector3.new(0, 0, 1)
+		-- 在藍色箭頭方向將物件向後移動 1 個單位（返回起點）
+		script.Parent.Position += Vector3.new(0, 0, -1)
 		-- 暫停 0.5 秒後再進行下一次移動
 		task.wait(0.5)
 	end
