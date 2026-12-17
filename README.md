@@ -1,3 +1,5 @@
 下堂會有遊戲分享環節
+
 遊戲要有Checkpoint和AssemblyAngularVelocity，而且關卡不能太短
+
 平台跳躍遊戲中，玩家掉出平台後應該會死亡或重新開始
