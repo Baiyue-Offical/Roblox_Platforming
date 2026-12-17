@@ -1,3 +1,4 @@
+-- https://github.com/Baiyue-Offical/Roblox_Platforming/
 -- 開啟一個無限循環，讓物件永遠來回移動
 while true do
 	-- for loop 1：將物件沿著藍色箭頭方向向前移動 (選擇一個"Part"，然後選擇"Move"，就能看到"Part"可移動的方向。)
